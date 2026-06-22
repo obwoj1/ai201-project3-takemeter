@@ -5,6 +5,8 @@ A fine-tuned text classifier that evaluates discourse quality in r/nba by labeli
 
 📓 **Notebook:** [ai201_project3_takemeter.ipynb](ai201_project3_takemeter.ipynb)
 
+**VID** https://drive.google.com/file/d/1kqlwyQ3G98poqPX-dumRQewAsGuVCO6T/view?usp=sharing
+
 ---
 
 ## Community Choice
